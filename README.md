@@ -21,4 +21,3 @@ This API allows users to **register, login, create, and view notes** securely. E
 
 ---
 
-
